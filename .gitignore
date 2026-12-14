@@ -7,3 +7,5 @@ venv/
 .ipynb_checkpoints/
 model_ckpt/
 figures/
+model/
+methods/KAN/model/
