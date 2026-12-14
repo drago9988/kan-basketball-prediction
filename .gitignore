@@ -1,0 +1,9 @@
+*.csv
+*.parquet
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+model_ckpt/
+figures/
