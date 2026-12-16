@@ -3,6 +3,7 @@ import time
 
 
 if __name__ == "__main__":
+    filename = "nba_draft_combine_raw.csv"
     timer_start = time.time()
     
     
